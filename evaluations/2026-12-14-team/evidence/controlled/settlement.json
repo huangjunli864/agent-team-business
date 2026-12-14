@@ -1,0 +1,33 @@
+{
+  "run_id": "revision-metered-team-20261214",
+  "pricebook_version": "usd-cents-v1",
+  "economy_version": "collaboration-v1",
+  "revenue_cents": 61126,
+  "refunds_cents": 0,
+  "order_fees_cents": 22316,
+  "operating_overhead_cents": 25000,
+  "model_cents": 3,
+  "compute_cents": 1,
+  "labor_cents": 0,
+  "tools_cents": 0,
+  "net_profit_cents": 11406,
+  "closing_cash_cents": 111406,
+  "valid_orders": 4,
+  "reward": 1,
+  "accepted_orders": 4,
+  "on_time_deliveries": 4,
+  "rework_cents": 2400,
+  "harbor_trial": "CASE-004-customer-revision__zXRFDeM",
+  "case": "revision",
+  "evidence": {
+    "model_cents": "provider-usage.jsonl",
+    "compute_cents": "pilot-measurement.json",
+    "labor_cents": "pilot-measurement.json",
+    "tools_cents": "pilot-measurement.json"
+  },
+  "adapter_diagnostics": {
+    "reported_model_cost_usd": 0.03,
+    "cost_complete": true,
+    "requests": 11
+  }
+}

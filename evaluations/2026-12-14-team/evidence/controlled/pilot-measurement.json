@@ -1,0 +1,11 @@
+{
+  "elapsed_ms": 26870,
+  "reserved_cpus": 2,
+  "cpu_cents_per_hour": 30,
+  "input_cents_per_million": 200,
+  "output_cents_per_million": 800,
+  "human_interventions": 0,
+  "paid_tool_calls": 0,
+  "model_call_limit": 20,
+  "model_output_limit_per_call": 640
+}

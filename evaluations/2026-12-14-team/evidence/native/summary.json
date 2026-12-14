@@ -1,0 +1,24 @@
+{
+  "seed": 20261214,
+  "accepted_orders": 6,
+  "on_time_deliveries": 3,
+  "verified_member_handoffs": 12,
+  "member_sessions": 8,
+  "revenue_cents": 44582,
+  "order_fees_cents": 38891,
+  "operating_overhead_cents": 25000,
+  "rework_cents": 3600,
+  "recorded_requests": 98,
+  "aborted_trace_requests": 1,
+  "formal_reward": null,
+  "network_policy": "public",
+  "source_sha256": {
+    "business-audit.json": "ae92b08e39190ad420cf2639eba6ffd0eddcd1abe5d31c19c96ade36a3beed43",
+    "harbor-result.json": "ba54e473e46f532ffacaf9c48ad7bc6e1fd523c0159538d6bc7fc3281b202059",
+    "team-instruction.md": "67d7bfa2f22996da6b4071819c675dc9f18d0f7751bbb956cb71661a72dfaace",
+    "penguin-outcome.json": "30e23fd35f88c47c85d0179c131fee24a2bc67aee4ce6241f30fd146546d67b9",
+    "penguin-cost-by-session.json": "7bcb6f280dd838dc5d8bed25c578cfd6e60e3212b1e2941b528ed399e4cae297",
+    "penguin-cost-by-model.json": "a21f1623ff0a39d1324c9699ed18fdd91a48863aa29cd35d8f9949b6038c1183"
+  },
+  "operating_result_before_resource_costs_cents": -22909
+}

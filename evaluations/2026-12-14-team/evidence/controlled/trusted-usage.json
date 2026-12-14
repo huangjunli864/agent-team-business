@@ -1,0 +1,25 @@
+{
+  "run_id": "revision-metered-team-20261214",
+  "harbor_trial": "CASE-004-customer-revision__zXRFDeM",
+  "pricebook_version": "usd-cents-v1",
+  "rates": "pilot-usd-v1",
+  "variant": "team",
+  "model": "qwen-token-plan/qwen3.8-flash",
+  "model_cents": 3,
+  "compute_cents": 1,
+  "labor_cents": 0,
+  "tools_cents": 0,
+  "input_tokens": 11252,
+  "output_tokens": 917,
+  "requests_by_role": {
+    "lead": 3,
+    "draft_specialist": 4,
+    "revision_specialist": 4
+  },
+  "evidence": {
+    "model_cents": "provider-usage.jsonl",
+    "compute_cents": "pilot-measurement.json",
+    "labor_cents": "pilot-measurement.json",
+    "tools_cents": "pilot-measurement.json"
+  }
+}
